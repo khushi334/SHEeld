@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SheSecure | Shop</title>
+    <link rel="stylesheet" href="shop.css" />
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="logo">SHEeld</div>
+        <nav>
+            <a href="home.html">Home</a>
+
+            <!-- ✅ Cart icon added -->
+        <a href="cart.html" class="cart-icon">
+            🛒 <span id="cart-count">0</span>
+        </a>
+        </nav>
+    </header>
+
+    <section class="shop-section">
+        <h2>Women Safety Products</h2>
+
+        <div class="shop-container">
+
+            <!-- Product 1 -->
+            <div class="shop-card">
+                <img src="https://thesirona.com/cdn/shop/files/impower-pepper-2.jpg?v=1745990194" alt="Pepper Spray">
+                <div class="shop-content"></div>
+                <h3>Pepper Spray</h3>
+                <p>Compact & effective protection tool.</p>
+                <span class="price">₹245</span>
+
+                <button class="cart-btn" onclick="addToCart('Pepper Spray', 245)">Add to Cart</button>
+                <a href="https://www.flipkart.com/devil-cry-pepper-spray-glass-breaker-cap-free-holster-foam/p/itmccf7962303f81?pid=PSFGB5KHS8GZAD3S&lid=LSTPSFGB5KHS8GZAD3SZ38AMR&marketplace=FLIPKART&q=pepper+spray&store=hlc%2Fiwt%2Fmie&srno=s_1_9&otracker=AS_QueryStore_OrganicAutoSuggest_1_6_na_na_na&otracker1=AS_QueryStore_OrganicAutoSuggest_1_6_na_na_na&fm=search-autosuggest&iid=9a918c6c-3d37-477c-b0e6-b0721ebb5f60.PSFGB5KHS8GZAD3S.SEARCH&ppt=sp&ppn=sp&ssid=wkcqmeijqo0000001762281298635&qH=1f1385c3a7101653" class="shop-btn">Buy Now</a>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="shop-card">
+                <img src="https://m.media-amazon.com/images/I/61+YjC5IENL.jpg" alt="Alarm">
+                <h3>Personal Safety Alarm</h3>
+                <p>Loud alarm alerts people nearby.</p>
+                <span class="price">₹499</span>
+                <button class="cart-btn" onclick="addToCart('Personal Safety Alarm', 499)">Add to Cart</button>
+                <a href="https://www.flipkart.com/pericat-non-monitored-personal-security-alarm/p/itm3c5493a163722?pid=PRAHFZCBVQ4PMGCW&lid=LSTPRAHFZCBVQ4PMGCWTJR5VD&marketplace=FLIPKART&q=Personal+Safety+Alarm+for+women&store=hlc%2Fiwt%2Fqrx&srno=s_1_2&otracker=search&otracker1=search&fm=Search&iid=df0fbec1-3cf2-474f-9432-34e40db0eb5c.PRAHFZCBVQ4PMGCW.SEARCH&ppt=sp&ppn=sp&ssid=2e1kjul2sw0000001762281440534&qH=48dd437be91a30b6" class="shop-btn">Buy Now</a>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="shop-card">
+                <img src="https://m.media-amazon.com/images/I/71Mhw6n+0AL.jpg" alt="Smart Tracker">
+                <h3>Smart GPS Tracker</h3>
+                <p>Live safety tracking device.</p>
+                <span class="price">₹1511</span>
+                <button class="cart-btn" onclick="addToCart('Smart GPS Tracker', 1511)">Add to Cart</button>
+                <a href="https://www.flipkart.com/plutlo-wired-4g-gps-tracker-car-real-time-tracking-agps-beidou-lbs-device/p/itm245130da85435?pid=GPSHCBVZQXZESZ5F&lid=LSTGPSHCBVZQXZESZ5FK59LED&marketplace=FLIPKART&q=smart+GPS+tracker&store=1mt%2Fkiq%2Ft8u%2Fgbj&srno=s_1_12&otracker=search&otracker1=search&fm=Search&iid=en_cGdro9kIz4Ilvb9JWBXIVzm27tsrMylHA8V00k1_0laiO8tvmGXLDqjQeLLXOBQzekZEYgarygOPNDSTKfKEdg%3D%3D&ppt=sp&ppn=sp&ssid=qq6o7bpmg00000001762281490743&qH=b0e279a839d58f73" class="shop-btn">Buy Now</a>
+            </div>
+
+            <div class="shop-card">
+  <img src="https://m.media-amazon.com/images/I/81QdQVYE83S.jpg" alt="Pepper Gel Spray">
+  <h3>Pepper Gel Spray</h3>
+  <p>Longer range & low blowback for extra safety.</p>
+  <span>₹292</span>
+  <button class="cart-btn" onclick="addToCart('Pepper Gel Spray', 292)">Add to Cart</button>
+  <a href="https://www.flipkart.com/impower-powerful-self-defence-women-safety-pack-2-55-ml-each-pepper-gel-spray/p/itm65672225611ac?pid=PSFEYDX6SC7Q9XTU&lid=LSTPSFEYDX6SC7Q9XTUKJT9UV&marketplace=FLIPKART&q=pepper+gel+spray&store=hlc%2Fiwt%2Fmie&srno=s_1_1&otracker=search&otracker1=search&fm=Search&iid=en_X_DMdLQjN55WMzfZLOu8R1XL2sviqMintyEBHqK8STMK34ahSMJwLb9q8hDTe64aWrNjBlHNG9dIhN7DgH8BsvUFjCTyOHoHZs-Z5_PS_w0%3D&ppt=sp&ppn=sp&ssid=sg52qpfqs00000001762281555777&qH=8edb75a9f124fa2b" class="shop-btn">Buy Now</a>
+</div>
+
+
+<div class="shop-card">
+  <img src="https://m.media-amazon.com/images/I/613svUkqvOL.jpg" alt="Smart Safety Ring">
+  <h3>Smart Safety Ring</h3>
+  <p>Hidden SOS button alerts contacts instantly.</p>
+  <span>₹2,299</span>
+  <button class="cart-btn" onclick="addToCart('Smart Safety Ring', 2299)">Add to Cart</button>
+  <a href="https://www.amazon.in/Govllfoz-Tracker-Quality-Monitoring-Gesture/dp/B0DZ1R3JSY/ref=sr_1_3_sspa?sr=8-3-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY" class="shop-btn">Buy Now</a>
+</div>
+
+
+<div class="shop-card">
+  <img src="https://assets.myntassets.com/dpr_1.5,q_30,w_400,c_limit,fl_progressive/assets/images/33047292/2025/7/26/148fad69-6284-46b9-8d31-ba1235f6847f1753529830423-SUROSKIE-Afreen-A-Timeless-Elegance-Body-Mist---50-ml-316175-1.jpg" alt="Pepper Perfume">
+  <h3>Pepper Perfume Spray</h3>
+  <p>Pepper spray disguised as a fragrance bottle.</p>
+  <span>₹167</span>
+  <button class="cart-btn" onclick="addToCart('Pepper Perfume Spray', 167)">Add to Cart</button>
+  <a href="https://www.amazon.in/Newish-NW-5070-P-Powerful-Pepper-Defence/dp/B07G5WRD52/ref=sr_1_6?sr=8-6" class="shop-btn">Buy Now</a>
+</div>
+
+
+<div class="shop-card">
+  <img src="https://hasthip.com/cdn/shop/files/51JkXpI1SCL_9521964d-ed7d-460f-b56a-881bfae532b5.jpg?v=1732788275" alt="Keychain Set">
+  <h3>Self-Defense Keychain</h3>
+  <p>Compact multi-tool keychain with alarm & stick.</p>
+  <span>₹476</span>
+  <button class="cart-btn" onclick="addToCart('Self-Defense Keychain', 476)">Add to Cart</button>
+  <a href="https://www.amazon.in/Devil-Will-Emergency-Keychain-Protection/dp/B0BPPZFZJD/ref=sr_1_1_sspa?sr=8-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY" class="shop-btn">Buy Now</a>
+</div>
+
+
+<div class="shop-card">
+  <img src="https://m.media-amazon.com/images/I/71xMj4ZOGeL.jpg" alt="SOS Bracelet">
+  <h3>Smart SOS Bracelet</h3>
+  <p>One-tap alert to 5 emergency contacts.</p>
+  <span>₹6959</span>
+  <button class="cart-btn" onclick="addToCart('Smart SOS Barcelet', 6959)">Add to Cart</button>
+  <a href="https://www.amazon.in/SOS-Wristband-Emergency-Speakerphone-Alzheimers/dp/B0BL9PY6CJ/ref=sr_1_3?sr=8-3" class="shop-btn">Buy Now</a>
+</div>
+
+
+<div class="shop-card">
+  <img src="https://m.media-amazon.com/images/I/41-ShqpsjGL.jpg" alt="Anti-Molestation Band">
+  <h3>Shock Defense Band</h3>
+  <p>Electric shock feature deters attackers.</p>
+  <span>₹299</span>
+  <button class="cart-btn" onclick="addToCart('Shock Defense Band', 299)">Add to Cart</button>
+  <a href="https://www.amazon.in/TrekEaze-Survival-Paracord-Bracelet-Emergency/dp/B0C9T7LPX6/ref=sr_1_1?sr=8-1" class="shop-btn">Buy Now</a>
+</div>
+
+<div class="shop-card">
+  <img src=https://i0.wp.com/www.giftanaindia.com/wp-content/uploads/2023/03/RFID-Credit-Card-Holder-Smart-Wallet-1.jpg" alt="RFID Safe Wallet">
+  <h3>RFID-Safe Wallet</h3>
+  <p>Protects your cards, prevents digital theft.</p>
+  <span>₹2399</span>
+  <button class="cart-btn" onclick="addToCart('RFID- Safe Wallet', 2399)">Add to Cart</button>
+  <a href="https://www.amazon.in/AirTag-Wallet-Technology-Minimalist-Included/dp/B0D25Z416R/ref=sr_1_1_sspa?sr=8-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY" class="shop-btn">Buy Now</a>
+</div>
+
+
+<div class="shop-card">
+  <img src="https://images-cdn.ubuy.co.in/6350ee99d91fc816da31e5fd-smart-gps-tracker-spy-mini-portable-real.jpg" alt="Mini GPS Tracker">
+  <h3>Mini GPS Tracker</h3>
+  <p>Track your location via connected mobile app.</p>
+  <span>₹2259</span>
+  <button class="cart-btn" onclick="addToCart('Mini GPS Tracker', 2259)">Add to Cart</button>
+  <a href="https://www.amazon.in/Truckia-H12-Mini-Magnetic-Tracker/dp/B0FMFMXPKY/ref=sr_1_2_sspa?sr=8-2-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&psc=1" class="shop-btn">Buy Now</a>
+</div>
+
+
+<div class="shop-card">
+  <img src="https://m.media-amazon.com/images/I/61uMUSrFR3S._AC_UF1000,1000_QL80_.jpg" alt="Portable Door Lock">
+  <h3>Portable Door Lock</h3>
+  <p>Protects rooms in hotels/home from intrusion.</p>
+  <span>₹349</span>
+  <button class="cart-btn" onclick="addToCart('Portable Door Lock', 349)">Add to Cart</button>
+  <a href="https://www.amazon.in/Upgraded-Christmas-Essentials-Apartment-Additional/dp/B0CJPR2XY4/ref=sr_1_1_sspa?sr=8-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&psc=1" class="shop-btn">Buy Now</a>
+</div>
+
+
+<div class="shop-card">
+  <img src="https://images-cdn.ubuy.com.sa/6384621964129d6c8c3f38d3-zuzu-babe-metal-emergency-whistles-with.jpg" alt="Safety Whistle">
+  <h3>Loud Safety Whistle</h3>
+  <p>High-pitch alarm whistle for emergencies.</p>
+  <span>₹392</span>
+  <button class="cart-btn" onclick="addToCart('Loud Safety Whistle', 392)">Add to Cart</button>
+  <a href="https://www.amazon.in/Emergency-Whistles-Lifeguard-Keychain-Signaling/dp/B0BZDLPJX3/ref=sr_1_1_sspa?sr=8-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY" class="shop-btn">Buy Now</a>
+</div>
+
+
+            <!-- Product 4 -->
+<div class="shop-card">
+    <img src="https://m.media-amazon.com/images/I/61ZFdt3TJHL._UF1000,1000_QL80_.jpg" alt="Stun Gun">
+    <h3>Mini Stun Gun</h3>
+    <p>High-voltage protection device, compact and powerful.</p>
+    <span class="price">₹1,299</span>
+    <button class="cart-btn" onclick="addToCart('Mini Stun Gun', 1299)">Add to Cart</button>
+    <a href="https://www.amazon.in/WBD-Pistol-Holster-Lighter-Multicolor/dp/B0BCZ6Q958/ref=sr_1_5?sr=8-5" class="shop-btn">Buy Now</a>
+</div>
+
+<!-- Product 5 -->
+<div class="shop-card">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8KfuMihUnqZLP7_CQn28y7ulIT-rsTnGrgw&s" alt="Safety Keychain">
+    <h3>Safety Keychain Kit</h3>
+    <p>Includes alarm, pointed self-defense tool & keychain.</p>
+    <span class="price">₹699</span>
+    <button class="cart-btn" onclick="addToCart('Safety Keychain Kit', 699)">Add to Cart</button>
+    <a href="https://www.amazon.in/Devil-Will-Emergency-Keychain-Protection/dp/B0BPPZFZJD/ref=sr_1_1_sspa?sr=8-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&psc=1" class="shop-btn">Buy Now</a>
+</div>
+
+<!-- Product 6 -->
+<div class="shop-card">
+    <img src="https://m.media-amazon.com/images/I/61Xz2J3OtLL.jpg" alt="Tactical Pen">
+    <h3>Tactical Metal Pen</h3>
+    <p>Self-defense pen with glass-breaker tip.</p>
+    <span class="price">₹109</span>
+    <button class="cart-btn" onclick="addToCart('Tactical Metal Pen', 109)">Add to Cart</button>
+    <a href="https://www.amazon.in/Karya-Siddhi-Traders-Shocking-Electric/dp/B0DCSPSFVK/ref=sr_1_12?sr=8-12" class="shop-btn">Buy Now</a>
+</div>
+
+<!-- Product 7 -->
+<div class="shop-card">
+    <img src="https://mb.cision.com/Public/3483/9429583/84d28b2e2f67354a_800x800ar.png" alt="Safety Bracelet">
+    <h3>GPS Safety Bracelet</h3>
+    <p>Wearable device to track location & send alerts.</p>
+    <span class="price">₹1,999</span>
+    <button class="cart-btn" onclick="addToCart('GPS Safety Bracelet', 1999)">Add to Cart</button>
+    <a href="https://www.amazon.in/SOS-Wristband-Emergency-Speakerphone-Alzheimers/dp/B0BL9PY6CJ/ref=sr_1_16?sr=8-16" class="shop-btn">Buy Now</a>
+</div>
+
+<!-- Product 8 -->
+<div class="shop-card">
+    <img src="https://m.media-amazon.com/images/I/71CcnDSWCTL.jpg" alt="Travel Door Lock">
+    <h3>Portable Door Lock</h3>
+    <p>Extra protection for hotels & PG rooms.</p>
+    <span class="price">₹359</span>
+    <button class="cart-btn" onclick="addToCart('Portable Dooe Lock', 359)">Add to Cart</button>
+    <a href="https://www.amazon.in/Upgraded-Christmas-Essentials-Apartment-Additional/dp/B0CJPR2XY4/ref=sr_1_1_sspa?sr=8-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&psc=1" class="shop-btn">Buy Now</a>
+</div>
+
+<!-- Product 9 -->
+<div class="shop-card">
+    <img src="https://m.media-amazon.com/images/I/61PWchSxT+L.jpg" alt="Flashlight">
+    <h3>LED Flashlight</h3>
+    <p>High-brightness torch with SOS mode.</p>
+    <span class="price">₹599</span>
+    <button class="cart-btn" onclick="addToCart('LED Flashlight', 599)">Add to Cart</button>
+    <a href="https://www.amazon.in/Portronics-Rechargeable-Flashlight-Adjustable-Emergencies/dp/B0FDWWNT31/ref=sr_1_5?sr=8-5" class="shop-btn">Buy Now</a>
+</div>
+
+<!-- Product 10 -->
+<div class="shop-card">
+    <img src="https://m.media-amazon.com/images/I/81-O-v8HG1L.jpg" alt="Self Defense Book">
+    <h3>Self-Defense Guidebook</h3>
+    <p>Learn quick emergency defense techniques.</p>
+    <span class="price">₹1749</span>
+    <button class="cart-btn" onclick="addToCart('Self Defense Guidebook', 1749)">Add to Cart</button>
+    <a href="https://www.amazon.in/Special-Forces-Self-Defence-Handbook/dp/1782748970/ref=sr_1_5?sr=8-5" class="shop-btn">Buy Now</a>
+</div>
+
+<!-- Product 11 -->
+<div class="shop-card">
+    <img src="https://m.media-amazon.com/images/I/71-eWLfBHdL.jpg" alt="Smart Keychain">
+    <h3>Smart SOS Keychain</h3>
+    <p>Instant SOS alert through one-tap button.</p>
+    <span class="price">₹749</span>
+    <button class="cart-btn" onclick="addToCart('Smart SOS Keychain', 749)">Add to Cart</button>
+    <a href="https://www.amazon.in/Uniline-Rechargeable-Personal-Ultra-Bright-Keychain/dp/B0818ZD4BB/ref=sr_1_9?sr=8-9" class="shop-btn">Buy Now</a>
+</div>
+
+<!-- Product 12 -->
+<div class="shop-card">
+    <img src="https://m.media-amazon.com/images/I/814XIADM9pL._AC_UY1000_.jpg" alt="Anti-theft Bag">
+    <h3>Anti-Theft Bag</h3>
+    <p>Hidden zipper design with cut-proof material.</p>
+    <span class="price">₹749</span>
+    <button class="cart-btn" onclick="addToCart('Anti-Theft Bag', 749)">Add to Cart</button>
+    <a href="https://www.amazon.in/13-SOEME-Anti-Theft-Waterproof-Crossbody/dp/B0CQ8JJD5F/ref=sr_1_1_sspa?sr=8-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY" class="shop-btn">Buy Now</a>
+</div>
+
+
+        </div>
+
+    </section>
+    <script src="shop.js"></script>
+
+</body>
+</html>

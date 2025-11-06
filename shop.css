@@ -1,0 +1,149 @@
+body {
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+
+    /* ✅ Pastel pink gradient */
+    background: linear-gradient(135deg, #f8d7e8, #f2accb, #e48bb3);
+    background-attachment: fixed;
+}
+
+/* ---------- HEADER ---------- */
+.header {
+    padding: 18px 10%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #c2185b;
+    color: white;
+}
+
+.header a {
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+}
+
+/* ---------- SHOP SECTION ---------- */
+.shop-section {
+    padding: 60px 10%;
+    text-align: center;
+}
+
+.shop-section h2 {
+    font-size: 28px;
+    font-weight: 600;
+    color: #fff;
+}
+
+.shop-container {
+    margin-top: 35px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 22px;
+}
+
+/* ---------- PRODUCT CARD ---------- */
+.shop-card {
+    background: #ffffff;
+    padding: 18px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: 0.25s ease-in-out;
+    display: flex;
+    flex-direction: column;
+}
+
+/* ✅ Change BG color on hover */
+.shop-card:hover {
+    background: #ffd9ec;    /* pastel hover */
+    transform: scale(1.05);
+    box-shadow: 0 6px 18px rgba(0,0,0,0.25);
+}
+
+.shop-card img {
+    width: 100%;
+    height: 200px;
+    border-radius: 6px;
+    object-fit: cover;
+}
+
+/* ---------- TEXT ---------- */
+.price {
+    font-size: 18px;
+    color: #c2185b;
+    font-weight: 700;
+    display: block;
+    margin-top: 10px;
+}
+
+/* ---------- BUTTONS ---------- */
+.shop-btn {
+    background: #c2185b;
+    color: white;
+    text-decoration: none;
+    padding: 8px 14px;
+    border-radius: 6px;
+    font-weight: 600;
+    display: block;
+    width: 100%;
+    margin-top: 8px;
+    transition: 0.3s;
+}
+
+.shop-btn:hover {
+    background: #fff;
+    color: #c2185b;
+    border: 2px solid #c2185b;
+}
+
+.cart-btn {
+    background: #fff;
+    color: #c2185b;
+    border: 2px solid #c2185b;
+    padding: 8px 14px;
+    width: 100%;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+
+.cart-btn:hover {
+    background: #c2185b;
+    color: white;
+    transform: scale(1.05);
+}
+
+
+/* ------- CART ICON STYLE ------- */
+
+.cart-icon {
+    font-size: 20px;
+    font-weight: 600;
+    margin-left: 18px;
+    background: rgba(255, 255, 255, 0.2);
+    padding: 6px 12px;
+    border-radius: 20px;
+    color: white;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    transition: 0.3s;
+}
+
+.cart-icon:hover {
+    background: white;
+    color: #c2185b;
+    transform: scale(1.05);
+}
+
+/* Cart badge */
+#cart-count {
+    background: #ff1744;
+    color: white;
+    padding: 2px 6px;
+    border-radius: 50%;
+    font-size: 14px;
+}

@@ -1,0 +1,101 @@
+/* ✅ GLOBAL RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+/* ✅ Light pastel gradient background (like Login) */
+body {
+    background: linear-gradient(135deg, #f9dce5, #f7c6d9, #f3b5ce);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* ✅ Heading */
+h1 {
+    text-align: center;
+    font-size: 28px;
+    font-weight: 700;
+    color: #c2185b;
+    margin-bottom: 15px;
+}
+
+/* ✅ Wrapper Center */
+.signup-wrapper {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+/* ✅ Signup Card */
+form {
+    width: 380px;
+    background: #ffffffee;
+    padding: 22px;              /* reduced padding */
+    border-radius: 18px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+    display: flex;
+    flex-direction: column;
+    gap: 12px;                  /* smaller gap */
+}
+
+/* ✅ Labels */
+label {
+    font-size: 14px;
+    color: #c2185b;
+    font-weight: 600;
+}
+
+/* ✅ Input Styling */
+button {
+    padding: 12px;              /* reduced height */
+    background: #c2185b;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+input:focus {
+    border-color: #c2185b;
+    box-shadow: 0 0 8px rgba(194, 24, 91, 0.3);
+}
+
+/* ✅ Button */
+button {
+    padding: 14px;
+    background: #c2185b;
+    border: none;
+    border-radius: 10px;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #a0144f;
+    transform: translateY(-2px);
+}
+
+/* ✅ Link Under Form */
+a {
+    text-align: center;
+    font-size: 14px;
+    color: #c2185b;
+    text-decoration: none;
+    margin-top: 5px;
+}
+
+a:hover {
+    text-decoration: underline;
+}

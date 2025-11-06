@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SheSecure | Login</title>
+    <link rel="stylesheet" href="login.css">
+</head>
+
+<body>
+
+    <div class="wrapper">
+
+        <div class="card">
+            <h2>Welcome Back</h2>
+            <p class="subtitle">Login to SHEeld</p>
+
+            <form id="loginForm" action="/login" method="POST">
+
+                <label>Email or Phone</label>
+                <input type="text" id="identifier" name="identifier" required placeholder="example@mail.com / 9876543210">
+
+                <label>Password</label>
+                <input type="password" id="password" name="password" required placeholder="Enter password">
+
+                <button type="submit" class="btn">Login</button>
+            </form>
+
+            <div class="links">
+                <a href="#">Forgot Password?</a>
+                <p>New here? <a href="signup.html">Create Account</a></p>
+            </div>
+        </div>
+
+    </div>
+
+    
+
+    <script src="login.js"></script>
+
+</body>
+</html>

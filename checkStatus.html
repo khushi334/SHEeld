@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Check Complaint Status | SheSecure</title>
+
+  <style>
+    body {
+      font-family: "Poppins", sans-serif;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      background: linear-gradient(135deg,#f7a8c1 0%,#d65582 40%,#8e478f 100%);
+    }
+    .card {
+      background: #ffffffee;
+      padding: 22px;
+      border-radius: 16px;
+      width: 350px;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+    }
+    h3 {
+      text-align: center;
+      margin-bottom: 12px;
+      color: #c2185b;
+    }
+    input {
+      width: 100%;
+      padding: 10px;
+      border-radius: 10px;
+      border: 1px solid #c2185b55;
+      margin-bottom: 12px;
+      font-size: 15px;
+    }
+    button {
+      width: 100%;
+      padding: 12px;
+      background: #c2185b;
+      border: none;
+      color: #fff;
+      border-radius: 10px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    button:hover {
+      background:#9e154a;
+    }
+    .result {
+      margin-top: 12px;
+      padding: 10px;
+      border-radius: 8px;
+      background: #fff;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="card">
+    <h3>Check Complaint Status</h3>
+
+    <input id="complaintIdInput" placeholder="Enter Complaint ID" />
+
+    <button id="checkBtn">Check Status</button>
+
+    <div id="result" class="result" style="display:none;"></div>
+  </div>
+
+  <script src="status.js"></script>
+</body>
+</html>

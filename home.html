@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SheSecure | Women Safety Portal</title>
+    <link rel="stylesheet" href="home.css" />
+</head>
+
+<body>
+
+    <!-- ✅ HEADER -->
+    <header class="header">
+        <div class="logo">
+            <img src="logo.png.png" alt="SheSecure Logo">
+        </div>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#report">Report</a>
+            <a href="#awareness">Awareness</a>
+            <a href="#helplines">Helplines</a>
+            <a href="#ngo">NGOs</a>
+            <a href="#safety">Safety Tips</a>
+            <a href="#shop">Shop</a>
+        </nav>
+    </header>
+
+
+    <!-- ✅ HOME -->
+    <section id="home" class="home">
+        <h1>Women Safety Portal</h1>
+        <p>A secure space to report incidents anonymously, learn, connect, and stay protected.</p>
+        <a href="#report" class="btn">Report Anonymously</a>
+    </section>
+
+
+   <!-- ANONYMOUS REPORT SECTION -->
+<section id="report" class="section">
+  <h2>Submit an Anonymous Report</h2>
+  <p class="muted">Write what happened below. Do not include personal details if you want full anonymity.</p>
+
+  <form id="reportForm">
+
+    <label for="topic">Select Topic</label>
+    <select id="topic" aria-label="Report topic">
+      <option value="">-- Select (optional) --</option>
+      <option>Domestic Violence</option>
+      <option>Sexual Assault</option>
+      <option>Harassment / Stalking</option>
+      <option>Mental Health Abuse</option>
+      <option>Legal Advice</option>
+      <option>Workplace Harassment</option>
+      <option>Other</option>
+    </select>
+
+    <label for="message">Describe the Incident</label>
+    <textarea id="message" placeholder="Write about incident..." rows="6" autocomplete="off" autocorrect="off" spellcheck="true"></textarea>
+
+    <label style="display:flex;align-items:center;gap:8px;margin-top:10px;">
+      <input type="checkbox" id="includeHelplines" />
+      <span>Include relevant helpline numbers with my report</span>
+    </label>
+
+    <label for="attachment" style="display:block;margin-top:12px;font-weight:600;">
+      Attach photo or video (optional)
+    </label>
+    <input type="file" id="attachment" accept="image/*,video/*" style="margin-bottom:8px;" />
+
+    <div style="display:flex;gap:12px;align-items:center;margin-top:8px;">
+      <!-- ✅ FIXED BUTTON -->
+      <button type="submit" id="sendReport" class="btn">Send Anonymously</button>
+      <div id="reportStatus" class="muted">Not sent</div>
+    </div>
+
+  </form>
+
+  <div style="margin-top: 20px; text-align:center;">
+    <button onclick="location.href='checkStatus.html'" class="btn">
+      Check Complaint Status
+    </button>
+  </div>
+
+</section>
+
+<!-- ✅ SHOPPING SECTION -->
+<section id="shopping" class="section shop-preview">
+    <h2>Women Safety Store</h2>
+    <p>Explore trusted products that help keep you safe.</p>
+
+    <div class="shop-preview-box">
+        <img src="https://m.media-amazon.com/images/I/61+YjC5IENL.jpg" alt="Product" />
+        <div class="shop-text">
+            <h3>Safety Products Available</h3>
+            <p>Pepper spray · Safety alarm · GPS tracker · Smart jewelry & more</p>
+            <button onclick="location.href='shop.html'" class="shop-btn-home">
+                Go to Store →
+            </button>
+        </div>
+    </div>
+</section>
+
+
+
+<!-- ✅ AWARENESS -->
+<section id="awareness" class="section grey">
+    <h2>Awareness</h2>
+    <p>Learn about women's safety, rights, laws, and support services.</p>
+
+    <!-- ✅ All cards inside one grid -->
+    <div class="cards" id="awareness-cards">
+
+        <!-- DEFAULT VISIBLE CARDS -->
+        <div class="card">
+            <h3>Domestic Violence</h3>
+            <p>Includes physical, emotional, sexual, and economic abuse within family.</p>
+        </div>
+
+        <div class="card">
+            <h3>Cyber Harassment</h3>
+            <p>Online stalking, blackmailing, threats, and impersonation.</p>
+        </div>
+
+        <div class="card">
+            <h3>Workplace Harassment</h3>
+            <p>Harassment, discrimination, and sexual misconduct at work.</p>
+        </div>
+
+        <div class="card">
+            <h3>Human Trafficking</h3>
+            <p>Trafficking for forced labour, sexual exploitation, or marriage.</p>
+        </div>
+
+        <div class="card">
+            <h3>Acid Attacks</h3>
+            <p>Violent assault with acid intended to harm, disfigure or kill.</p>
+        </div>
+
+        <div class="card">
+            <h3>Legal Rights for Women</h3>
+            <p>IPC: 354, 375, POSH Act, Domestic Violence Act, etc.</p>
+        </div>
+
+        <!-- ✅ MORE CARDS (Initially hidden) -->
+        <div class="card hidden">
+            <h3>Dowry Prohibition Act</h3>
+            <p>Protects women from dowry-related harassment or violence.</p>
+        </div>
+
+        <div class="card hidden">
+            <h3>Child Marriage Prohibition</h3>
+            <p>Prevents minor girls from being forced into marriage.</p>
+        </div>
+
+        <div class="card hidden">
+            <h3>Cyber Laws for Women</h3>
+            <p>Protection against revenge porn, threats, identity theft.</p>
+        </div>
+
+        <div class="card hidden">
+            <h3>Filing an FIR</h3>
+            <p>Women can file FIR at any police station any time (Zero FIR).</p>
+        </div>
+
+        <div class="card hidden">
+            <h3>Legal Aid Support</h3>
+            <p>Free legal services available for women victims.</p>
+        </div>
+
+    </div>
+
+    <div class="see-more-container">
+        <button class="see-more-btn" id="seeMoreBtn">See More →</button>
+    </div>
+</section>
+
+
+    <!-- ✅ HELPLINES -->
+    <section id="helplines" class="helpline-section">
+    <h2>Emergency Helplines</h2>
+    <p class="helpline-sub">
+        If you are in immediate danger, contact the numbers below.
+    </p>
+
+    <div class="helpline-container">
+
+        <div class="helpline-card">
+            <div class="icon">📞</div>
+            <h3>Women Helpline</h3>
+            <p class="number">181</p>
+        </div>
+
+        <div class="helpline-card">
+            <div class="icon">🚨</div>
+            <h3>Emergency</h3>
+            <p class="number">112</p>
+        </div>
+
+        <div class="helpline-card">
+            <div class="icon">👮‍♂️</div>
+            <h3>Police</h3>
+            <p class="number">100</p>
+        </div>
+
+        <div class="helpline-card">
+            <div class="icon">📲</div>
+            <h3>NCW WhatsApp</h3>
+            <p class="number">7827170170</p>
+        </div>
+
+        <div class="helpline-card">
+            <div class="icon">🧒</div>
+            <h3>Child Helpline</h3>
+            <p class="number">1098</p>
+        </div>
+
+        <div class="helpline-card">
+            <div class="icon">🆘</div>
+            <h3>Women in Distress</h3>
+            <div class="number">1091</div>
+        </div>
+
+    </div>
+</section>
+
+
+
+
+    <!-- Search -->
+    <section class="ngo-section" id="ngo">
+    <h2 style="text-align:center;">NGO Support Group</h2>
+
+    <!-- Search -->
+    <div class="ngo-search">
+        <input type="text" id="searchBox" placeholder="Search by location... (Delhi, Mumbai)">
+        <button class="ngo-btn" onclick="searchNGO()">Search</button>
+        <button class="ngo-btn-outline" onclick="resetSearch()">Reset</button>
+    </div>
+
+    <div class="ngo-container" id="ngoContainer">
+
+        <!-- NGO Cards -->
+        <div class="ngo-card" data-location="Delhi">
+            <h3>Saksham Foundation</h3>
+            <p class="location">📍 Delhi</p>
+            <p class="contact">📞 +91 9876543210</p>
+            <p class="details">Offers counselling, legal aid, and shelter to women facing abuse & harassment.</p>
+            <button class="ngo-btn">Contact</button>
+        </div>
+
+        <div class="ngo-card" data-location="Delhi">
+            <h3>Delhi Women Care</h3>
+            <p class="location">📍 Delhi</p>
+            <p class="contact">📞 +91 9977665544</p>
+            <p class="details">Supports survivors of domestic violence with legal & medical guidance.</p>
+            <button class="ngo-btn">Contact</button>
+        </div>
+
+        <div class="ngo-card" data-location="Mumbai">
+            <h3>Hope Trust</h3>
+            <p class="location">📍 Mumbai</p>
+            <p class="contact">📞 +91 8899441122</p>
+            <p class="details">A 24×7 support group helping women with emergency rescue & awareness.</p>
+            <button class="ngo-btn">Contact</button>
+        </div>
+
+        <div class="ngo-card" data-location="Mumbai">
+            <h3>SafeLives Org</h3>
+            <p class="location">📍 Mumbai</p>
+            <p class="contact">📞 +91 7788995566</p>
+            <p class="details">Self-defense workshops + emotional support & legal counseling.</p>
+            <button class="ngo-btn">Contact</button>
+        </div>
+
+        <!-- hidden -->
+        <div class="ngo-card hidden" data-location="Delhi">
+            <h3>Sahyog India</h3>
+            <p class="location">📍 Delhi</p>
+            <p class="contact">📞 +91 8811223344</p>
+            <p class="details">Shelter & emergency response for harassment survivors.</p>
+            <button class="ngo-btn">Contact</button>
+        </div>
+
+        <div class="ngo-card hidden" data-location="Bangalore">
+            <h3>Seva Helping Hands</h3>
+            <p class="location">📍 Bangalore</p>
+            <p class="contact">📞 +91 7001122334</p>
+            <p class="details">Trains women in safety, legal literacy & rehabilitation.</p>
+            <button class="ngo-btn">Contact</button>
+        </div>
+
+        <div class="ngo-card hidden" data-location="Hyderabad">
+            <h3>Women for Women</h3>
+            <p class="location">📍 Hyderabad</p>
+            <p class="contact">📞 +91 7011332244</p>
+            <p class="details">Provides counseling and connections to legal & psychological support.</p>
+            <button class="ngo-btn">Contact</button>
+        </div>
+
+        <div class="ngo-card hidden" data-location="Jaipur">
+            <h3>Nirbhaya Group</h3>
+            <p class="location">📍 Jaipur</p>
+            <p class="contact">📞 +91 9001122334</p>
+            <p class="details">Awareness campaigns, advocacy & mental health programs.</p>
+            <button class="ngo-btn">Contact</button>
+        </div>
+
+    </div>
+
+    <div style="text-align:center;">
+        <button id="viewMoreBtn" class="ngo-btn-outline" onclick="viewMore()">View More</button>
+    </div>
+
+</section>
+
+
+
+    <section id="safety" class="safety-section">
+    <h2>Safety Tips</h2>
+    <p class="safety-sub">Stay aware. Stay prepared. Stay safe.</p>
+
+    <div class="safety-container">
+
+        <div class="safety-card">
+            <span class="icon">📍</span>
+            <p>Share your live location with trusted contacts.</p>
+        </div>
+
+        <div class="safety-card">
+            <span class="icon">📞</span>
+            <p>Keep emergency numbers on speed dial.</p>
+        </div>
+
+        <div class="safety-card">
+            <span class="icon">🌙</span>
+            <p>Avoid isolated or poorly lit areas at night.</p>
+        </div>
+
+        <div class="safety-card">
+            <span class="icon">🥋</span>
+            <p>Learn basic self-defense skills.</p>
+        </div>
+
+        <div class="safety-card">
+            <span class="icon">⚠️</span>
+            <p>Trust your instincts — leave if something feels wrong.</p>
+        </div>
+
+        <div class="safety-card">
+            <span class="icon">🧠</span>
+            <p>Stay aware of surroundings & avoid distractions.</p>
+        </div>
+
+    </div>
+</section>
+
+
+
+    <!-- ✅ FOOTER -->
+    <footer class="footer">
+        © 2025 ShEeld | Women Safety Portal  
+    </footer>
+
+
+    <!-- SHEsecure Chatbot -->
+<div class="chat-widget">
+  <img src="cloud.png.png" class="chat-cloud" id="chat-toggle" />
+
+  <div class="chat-box" id="chat-box">
+    <div class="chat-header">
+      SHEeld Assistant
+      <span id="chat-close" class="close-btn">✖</span>
+    </div>
+
+    <div class="chat-messages" id="chat-messages">
+      <div class="bot-message message">
+        Hello! I’m SHEeld 🤍💗<br>How can I assist you today?
+      </div>
+    </div>
+
+    <div class="chat-input">
+      <input type="text" id="user-input" placeholder="Type your message..." />
+      <button id="send-btn">➤</button>
+    </div>
+  </div>
+</div>
+
+
+    <script src="home.js" ></script>
+
+
+</body>
+</html>
